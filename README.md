@@ -1,6 +1,6 @@
-# 3D Shadow Projection Lamp Optics & CoreXY Print Guide
+# 3D Shadow Projection Lamp Optics & Bambu Lab A1 Precision FDM Print Guide
 
-Engineering notes, wall-projection geometry calculator (Python), and calibrated **0.12mm PLA+ CoreXY slicer settings** for designing and 3D printing razor-sharp **optical 3D shadow projection lamps**.
+Engineering notes, wall-projection geometry calculator (Python), and calibrated **0.12mm PLA+ Bambu Lab A1 Precision FDM slicer settings** for designing and 3D printing razor-sharp **optical 3D shadow projection lamps**.
 
 - **Full Technical Guide:** https://aveshtech.in/guides/how-3d-shadow-projection-lamps-work/
 - **Shop 3D Shadow Projection Lamps (₹999):** https://aveshtech.in/category/shadow-lamps/
@@ -25,7 +25,7 @@ Where:
 ## Included Tools & Guides
 
 - `optics/shadow_projection_calculator.py` — Compute projected wall silhouette height, magnification ratio, and penumbra blur width before slicing.
-- `slicer-profiles/0.12mm-corexy-pla-plus.md` — Verified Bambu Lab / CoreXY settings for crisp stencil edges with zero stringing.
+- `slicer-profiles/0.12mm-corexy-pla-plus.md` — Verified Bambu Lab / Bambu Lab A1 Precision FDM settings for crisp stencil edges with zero stringing.
 
 ## Run the Optics Calculator
 
@@ -37,10 +37,10 @@ python optics/shadow_projection_calculator.py --led-to-stencil 65 --led-to-wall 
 
 ## About Avesh Technologies
 
-Built and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & engineering lab crafting 3D shadow projection lamps, custom 3D printed enclosures & decor, and 173+ ESP32, Arduino, ESP8266 & Raspberry Pi IoT hardware kits.
+Built and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & engineering lab crafting 3D shadow projection lamps, custom 3D printed enclosures & decor, and 172 ESP32, Arduino, ESP8266 & Raspberry Pi IoT hardware kits.
 
 - **Official Store:** https://aveshtech.in
-- **173+ IoT & Robotics Projects Hub:** https://aveshtech.in/projects/
+- **172 IoT & Robotics Projects Hub:** https://aveshtech.in/projects/
 - **Custom 3D Printing Quote Engine:** https://aveshtech.in/custom-3d-printing
 - **YouTube Demos & Bench Tests:** https://www.youtube.com/@AveshTechnologies
 - **LinkedIn:** https://www.linkedin.com/company/aveshtech-in/
