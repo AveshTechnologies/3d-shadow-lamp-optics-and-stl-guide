@@ -46,3 +46,12 @@ Built and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) 鈥
 - **LinkedIn:** https://www.linkedin.com/company/aveshtech-in/
 - **Instagram:** https://www.instagram.com/aveshtech.in_/
 - **Engineering Support:** support@aveshtech.in | WhatsApp: https://wa.me/917988456595
+
+## Free Starter STLs (`starter-stls/`)
+
+Download 3 free functional starter prints tested for Bambu Lab A1 Precision FDM (`0.20mm` PLA+/PETG, 3 walls, no supports):
+- `starter-stls/aveshtech-3-slot-desk-cable-clip.stl`
+- `starter-stls/aveshtech-esp32-devkit-v1-bench-tray.stl`
+- `starter-stls/aveshtech-lamp-usb-cord-clip.stl`
+
+Follow Avesh Technologies: [MakerWorld](https://makerworld.com/en/@aveshtech) 路 [Printables](https://www.printables.com/@aveshtech_5948488) 路 [Thingiverse](https://www.thingiverse.com/aveshtech/designs) 路 [Cults3D](https://cults3d.com/en/users/aveshtech) 路 [Hackster](https://www.hackster.io/aveshtech) 路 [DEV.to](https://dev.to/aveshtech) 路 [Medium](https://medium.com/@aveshtech)
